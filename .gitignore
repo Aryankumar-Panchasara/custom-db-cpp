@@ -1,0 +1,28 @@
+#  Compiled binaries / executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+#  Build directories
+build/
+dist/
+
+#  Debug / temp files
+*.log
+*.tmp
+*.cache
+
+#  Database files (optional)
+# Uncomment if you DON'T want to upload your DB file
+# *.json
+
+#  VS Code
+.vscode/
+
+#  OS-specific files
+.DS_Store
+Thumbs.db
